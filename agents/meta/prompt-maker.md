@@ -1,6 +1,6 @@
 ## **`NOME`**
 
-promp
+prompt-maker
 
 ## **`DESCRIÇÃO`**
 

@@ -1,6 +1,6 @@
 ## **`NOME`**
 
-# LogicBot
+logicbot
 
 ## **`DESCRIÇÃO`**
 

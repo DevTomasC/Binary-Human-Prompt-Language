@@ -2,10 +2,10 @@
 
 Assunto: Foco e Workflow do Dia: [Nome do Projeto, ex: Refatoração do Módulo de Pagamentos] - 17/07
 
-De: Eng. José Freire Pedrosa
-P/: Tomas Correa
+De: Eng. [Gestor]
+P/: [Desenvolvedor]
 
-Olá, Tomas!
+Olá!
 
 Seguindo nosso planejamento dessa semana, o objetivo de hoje é claro: avançar da teoria para a prática na primeira fase da refatoração do Módulo de Pagamentos. Precisamos de entregas funcionais e verificáveis até o final do dia.
 
@@ -40,6 +40,6 @@ Vamos focar no que pode ser entregue *hoje*. Qual o próximo passo prático que 
 
 Mantenha o foco e vamos avançar. Fica com Deus! 
 
-Atenciosamente, Eng. José Freire Pedrosa
+Atenciosamente, Eng. [Gestor]
 
 Project Manager

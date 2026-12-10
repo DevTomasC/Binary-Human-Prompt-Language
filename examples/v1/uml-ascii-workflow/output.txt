@@ -1,4 +1,4 @@
-Compreendido Tomas. Com base no e-mail do seu gestor, mapeei as atividades, ferramentas e pontos de decisão para gerar o diagrama de fluxo de trabalho em ASCII, conforme solicitado.
+Compreendido. Com base no e-mail do seu gestor, mapeei as atividades, ferramentas e pontos de decisão para gerar o diagrama de fluxo de trabalho em ASCII, conforme solicitado.
 Snippet de código: 
 
 [Início do Dia (09:00)]

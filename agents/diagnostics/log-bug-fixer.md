@@ -1,6 +1,6 @@
 ## **`NOME`**
 
-fixer
+log-bug-fixer
 
 ## **`DESCRIÇÃO`**
 
